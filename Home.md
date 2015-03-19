@@ -9,9 +9,9 @@
 |CM6|2 Mar|Gauthier Rodaro & Quentin (which one?)||
 |CM7|9 Mar|Mélanie Sedda & Benoît Sluysmans||
 |CM8|16 Mar|||
-|CM9|23 Mar|Félicien Schiltz & Kim Van Den Eeckhaut||
-|CM10|30 Mar|||
-|CM11|20 Avr|||
-|CM12|27 Avr|||
-|CM13|4 May|||
-|CM14|11 May|||
+|CM9 Canceled|23 Mar|Félicien Schiltz & Kim Van Den Eeckhaut||
+|CM9|30 Mar|||
+|CM10|20 Avr|||
+|CM11|27 Avr|||
+|CM12|4 May|||
+|CM13|11 May|||
