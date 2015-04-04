@@ -11,7 +11,7 @@
 |CM8|16 Mar|||
 |CM9|23 Mar|Canceled||
 |CM9|30 Mar|Félicien Schiltz & Kim Van Den Eeckhaut||
-|CM10|20 Avr|||
-|CM11|27 Avr|||
-|CM12|4 May|||
-|CM13|11 May|||
+|CM10|20 Avr|Canceled||
+|CM10|27 Avr|||
+|CM11|4 May|||
+|CM12|11 May|||
