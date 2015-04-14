@@ -5,7 +5,7 @@
 |CM2|9 Feb|||
 |CM3|11 Feb|||
 |CM4|16 Feb|||
-|CM5|23 Feb|Damien Scieur & Mathieu (which one?)||
+|CM5|23 Feb|Damien Scieur & Mathieu Dath|Received|
 |CM6|2 Mar|Gauthier Rodaro & Quentin (which one?)||
 |CM7|9 Mar|Mélanie Sedda & Benoît Sluysmans|Received|
 |CM8|16 Mar|||
