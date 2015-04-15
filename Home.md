@@ -8,7 +8,7 @@
 |CM5|23 Feb|Damien Scieur & Mathieu Dath|Received|
 |CM6|2 Mar|Gauthier Rodaro & Quentin (which one?)||
 |CM7|9 Mar|Mélanie Sedda & Benoît Sluysmans|Received|
-|CM8|16 Mar|||
+|CM8|16 Mar|Cyril de Bodt & Dounia Mulders||
 |CM9|23 Mar|Canceled||
 |CM9|30 Mar|Félicien Schiltz & Kim Van Den Eeckhaut||
 |CM10|20 Avr|Canceled||
