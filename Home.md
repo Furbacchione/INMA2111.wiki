@@ -14,4 +14,4 @@
 |CM10|20 Avr|Canceled||
 |CM10|27 Avr|Mélanie Sedda & Benoît Sluysmans||
 |CM11|4 May|Floran Hachez||
-|CM12|11 May|||
+|CM12|11 May|Kathleen Hemmer & Anne-Laure Levieux||
