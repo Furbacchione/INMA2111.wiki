@@ -12,6 +12,6 @@
 |CM9|23 Mar|Canceled||
 |CM9|30 Mar|Félicien Schiltz & Kim Van Den Eeckhaut||
 |CM10|20 Avr|Canceled||
-|CM10|27 Avr|Mélanie Sedda & Benoît Sluysmans|1/2 Received|
+|CM10|27 Avr|Mélanie Sedda & Benoît Sluysmans|Received|
 |CM11|4 May|Floran Hachez||
 |CM12|11 May|Kathleen Hemmer & Anne-Laure Levieux||
