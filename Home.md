@@ -3,7 +3,7 @@
 | ------------- |-------------| -----| -----|
 |CM1|4 Feb|Cyril de Bodt & Dounia Mulders|OK|
 |CM2|9 Feb|Damien Scieur & Mathieu Dath|OK|
-|CM3|11 Feb|Félicien Schiltz & Kim Van Den Eeckhaut|Received|
+|CM3|11 Feb|Félicien Schiltz & Kim Van Den Eeckhaut|OK|
 |CM4|16 Feb|Hélène Verhaeghe|1/2 Received|
 |CM5|23 Feb|Damien Scieur & Mathieu Dath|OK|
 |CM6|2 Mar|Gauthier Rodaro & Quentin Vanderlinden|OK|
